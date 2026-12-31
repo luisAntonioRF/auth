@@ -1,0 +1,64 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Configuración local y credenciales ###
+.env
+.env.*
+!.env.example
+!.env.template
+/src/main/resources/application.properties
+application-local.properties
+application-local.yml
+application-local.yaml
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+### Archivos generados y registros ###
+.kotlin/
+*.class
+*.log
+*.log.*
+/logs/
+*.hprof
+
+### Sistema operativo ###
+.DS_Store
+Thumbs.db
